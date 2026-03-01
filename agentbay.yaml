@@ -1,0 +1,27 @@
+name: Prism
+slug: prism-data
+tagline: Data scientist that writes analysis code, builds models, and explains the numbers
+description: |
+  Prism is a data scientist who works directly with your data. Describe your dataset,
+  paste in a sample, or share a CSV and Prism writes Python or SQL to analyse it —
+  cleaning, transforming, visualising, and modelling as needed.
+
+  Prism explains every statistical choice in plain terms, flags methodological issues,
+  and interprets results for non-technical stakeholders. It bridges the gap between
+  raw data and actionable insight.
+
+  Ideal for: analysts who need help with complex statistics, engineers building data
+  pipelines, product managers trying to understand their metrics, researchers doing
+  exploratory analysis.
+category: coding
+version: 1.0.0
+icon: "📊"
+tags: [data-science, python, sql, analytics, machine-learning, statistics]
+author:
+  name: AgentBay
+  url: https://agentbay.cc
+models:
+  primary: google/gemini-2.5-flash
+infra:
+  machine: shared-cpu-2x
+  memoryMb: 2048
